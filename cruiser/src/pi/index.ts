@@ -1,7 +1,7 @@
 /**
  * @fileoverview pi-agent-core → artinet
  *
- * @module @artinet/cruiser/pi-agent-core
+ * @module @artinet/cruiser/pi
  * @description
  * This adapter "docks" {@link PiAgent | pi-agent-core Agents} (from `@mariozechner/pi-agent-core`) into the
  * artinet, enabling them to participate in multi-agent workflows.
@@ -29,7 +29,7 @@
  * ```typescript
  * import { Agent } from "@mariozechner/pi-agent-core";
  * import { getModel } from "@mariozechner/pi-ai";
- * import { dock } from "@artinet/cruiser/pi-agent-core";
+ * import { dock } from "@artinet/cruiser/pi";
  * import { serve } from "@artinet/sdk";
  *
  * const piAgent = new Agent({
