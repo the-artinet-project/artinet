@@ -17,6 +17,8 @@ RUN npm init -y && npm install \
     @mastra/core \
     @mastra/server \
     @strands-agents/sdk \
+    @mariozechner/pi-agent-core \
+    @mariozechner/pi-ai \
     @anthropic-ai/claude-agent-sdk \
     @anthropic-ai/sdk \
     @openai/agents \
