@@ -15,6 +15,7 @@
  * | Framework  | Import Path                    | Agent Type           |
  * |------------|--------------------------------|----------------------|
  * | Claude     | `@artinet/cruiser/claude`      | {@link ClaudeAgent}  |
+ * | Google     | `@artinet/cruiser/google`      | {@link GoogleAgent}  |
  * | LangChain  | `@artinet/cruiser/langchain`   | {@link ReactAgent}   |
  * | Mastra     | `@artinet/cruiser/mastra`      | {@link MastraAgent}  |
  * | OpenClaw   | `@artinet/cruiser/openclaw`    | {@link OpenClawAgent}|
