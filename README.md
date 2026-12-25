@@ -10,7 +10,7 @@ Build, deploy, and orchestrate AI agents that communicate across frameworks usin
 | Package                                                              | Description                                                  | npm                                                                                                                                                                                                                                                                           |
 | -------------------------------------------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [`@artinet/sdk`](https://github.com/the-artinet-project/artinet-sdk) | Core SDK for building A2A agents with client/server support  | [![npm](https://img.shields.io/npm/v/@artinet/sdk?color=black&label=npm)](https://www.npmjs.com/package/@artinet/sdk)                                                                                                                                                         |
-| [`cruiser`](./cruiser/)                                              | Convert Openai/Anthropic/Langchain/etc agents into A2A agents  | [![npm](https://img.shields.io/npm/v/@artinet/cruiser?color=black&label=npm)](https://www.npmjs.com/package/@artinet/sdk)                                                                                                                                                     |
+| [`cruiser`](./cruiser/)                                              | Convert OpenAI/Anthropic/LangChain/etc. agents into A2A agents | [![npm](https://img.shields.io/npm/v/@artinet/cruiser?color=black&label=npm)](https://www.npmjs.com/package/@artinet/cruiser)                                                                                                                                                     |
 | [`fleet`](./fleet)                                                   | Server framework for hosting A2A agents with MCP integration | [![npm](https://img.shields.io/npm/v/@artinet/fleet?color=black&label=npm)](https://www.npmjs.com/package/@artinet/fleet)                                                                                                                                                     |
 | [`agent-relay`](./relay)                                             | Agent discovery and multi-agent communication                | [![npm](https://img.shields.io/npm/v/@artinet/agent-relay?color=black&label=npm)](https://www.npmjs.com/package/@artinet/agent-relay)                                                                                                                                         |
 | [`orc8`](./orc8)                                                     | Dynamic orchestration for A2A agents with MCP tool support   | [![npm](https://img.shields.io/npm/v/orc8?color=black&label=npm)](https://www.npmjs.com/package/orc8)                                                                                                                                                                         |
@@ -67,14 +67,13 @@ Cruiser docks agents from any framework onto artinet. Letting your OpenAI, Claud
 ```typescript
 import { Agent } from "@openai/agents";
 import { dock } from "@artinet/cruiser/openai";
-import { serve } from "@artinet/sdk";
 
 const openaiAgent = new Agent({
   name: "assistant",
   instructions: "You are a helpful assistant",
 });
 
-const agent = await dock(agent, { name: "My Assistant" });
+const agent = await dock(openaiAgent, { name: "My Assistant" });
 
 await agent.sendMessage("Hello, World!");
 ```
