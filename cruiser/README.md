@@ -27,6 +27,7 @@ Universal adapters for multi-agent interoperability.
 | **Strands (AWS)**    | `@artinet/cruiser/strands`   | Text ✅ |
 | **OpenClaw**         | `@artinet/cruiser/openclaw`  | Text ✅ |
 | **Pi**               | `@artinet/cruiser/pi`        | Text ✅ |
+| **Google GenAI**     | `@artinet/cruiser/google`    | Text ✅ |
 
 ## Installation
 
@@ -59,6 +60,9 @@ npm install @strands-agents/sdk
 
 # pi-agent-core
 npm install @mariozechner/pi-agent-core
+
+# Google GenAI (Gemini)
+npm install @google/genai
 ```
 
 ## Quick Start
